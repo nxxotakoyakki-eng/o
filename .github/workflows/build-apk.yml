@@ -23,7 +23,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Build Debug APK
-        run: gradle :theme:assembleDebug --no-daemon --stacktrace
+        run: gradle assembleDebug --no-daemon --stacktrace
 
       - name: Upload APK
         uses: actions/upload-artifact@v5
@@ -31,3 +31,4 @@ jobs:
         with:
           name: theme-apk
           path: "**/*.apk"
+        
