@@ -1,4 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <application android:label="KakaoTheme" />
+
+    <application
+        android:label="KakaoTheme"
+        android:hasCode="false">
+
+        <meta-data
+            android:name="com.kakao.talk.theme"
+            android:value="true" />
+        <meta-data
+            android:name="com.kakao.talk.theme.style"
+            android:value="theme" />
+    </application>
+
 </manifest>
+
